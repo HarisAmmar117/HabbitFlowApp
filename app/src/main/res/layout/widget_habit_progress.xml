@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:background="@drawable/widget_background">
+
+    <!-- Widget Title -->
+    <TextView
+        android:id="@+id/tvWidgetTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Habit Progress"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorPrimaryDark"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Circular Progress Container -->
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp">
+
+        <!-- Background Circle -->
+        <ProgressBar
+            android:id="@+id/pbWidgetProgressBackground"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:max="100"
+            android:progress="100"
+            android:progressDrawable="@drawable/circular_progress_background"
+            android:indeterminate="false" />
+
+        <!-- Foreground Circle (fills according to progress) -->
+        <ProgressBar
+            android:id="@+id/pbWidgetProgress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:max="100"
+            android:progress="0"
+            android:progressDrawable="@drawable/circular_progress"
+            android:indeterminate="false" />
+
+        <!-- Center Progress Text -->
+        <TextView
+            android:id="@+id/tvWidgetProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimaryDark"
+            android:layout_centerInParent="true" />
+    </RelativeLayout>
+
+    <!-- Additional Info -->
+    <TextView
+        android:id="@+id/tvWidgetSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Daily Goal"
+        android:textSize="12sp"
+        android:textColor="@color/textSecondary" />
+</LinearLayout>

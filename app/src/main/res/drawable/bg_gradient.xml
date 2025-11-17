@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Soft background color slightly tinted -->
+    <solid android:color="#F0FFF4"/> <!-- very light greenish white -->
+
+    <!-- Rounded corners -->
+    <corners android:radius="12dp"/>
+
+    <!-- Optional: inner padding -->
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp"/>
+
+    <!-- Optional: subtle shadow (for Lollipop+ only) -->
+    <!-- Elevation will be handled in RecyclerView item via CardView if needed -->
+</shape>

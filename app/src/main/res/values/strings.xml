@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Info -->
+    <string name="app_name">HabbitFlow</string>
+    <string name="tagline">Balance Your Mind, Body &amp; Routine</string>
+    <string name="welcome_message">Welcome to HabitFlow</string>
+
+    <!-- Common Buttons -->
+    <string name="add">Add</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_habits">Habits</string>
+    <string name="tab_mood">Mood Journal</string>
+    <string name="tab_reminder">Hydration</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Habit Tracker -->
+    <string name="habit_title">Daily Habits</string>
+    <string name="add_habit_hint">Enter a new habit (e.g., Drink water)</string>
+    <string name="habit_progress">0</string>
+    <string name="habit_completed">Completed!</string>
+
+    <!-- Mood Journal -->
+    <string name="mood_title">Mood Journal</string>
+    <string name="mood_today">How do you feel today?</string>
+    <string name="select_emoji">Select your mood emoji</string>
+    <string name="mood_history">Your past moods</string>
+
+    <!-- Hydration Reminder -->
+    <string name="hydration_title">Hydration Reminder</string>
+    <string name="set_reminder">Set Reminder Interval</string>
+    <string name="reminder_active">Reminder Active</string>
+
+    <!-- Advanced Feature -->
+    <string name="chart_title">Weekly Mood Trend</string>
+    <string name="widget_title">0</string>
+
+    <!-- Messages -->
+    <string name="no_data">No data yet. Start by adding something!</string>
+    <string name="data_saved">Data saved successfully!</string>
+    <string name="data_deleted">Item deleted successfully.</string>
+
+    <!-- Onboarding Screen Texts -->
+    <string name="onboard1_title">Track Your Daily Habits</string>
+    <string name="onboard1_desc">Build consistency and see your growth every day.</string>
+
+    <string name="onboard2_title">Reflect on Your Mood</string>
+    <string name="onboard2_desc">Capture emotions to understand your mental well-being.</string>
+
+    <string name="onboard3_title">Stay Hydrated</string>
+    <string name="onboard3_desc">Get gentle reminders to drink water throughout the day.</string>
+
+    <string name="get_started">Get Started</string>
+
+    <!-- Mood Journal -->
+
+    <!-- Emojis (optional for clarity, can match your spinner/emoji panel) -->
+    <string-array name="mood_emojis">
+        <item>😊 Happy</item>
+        <item>😔 Sad</item>
+        <item>😡 Angry</item>
+        <item>😴 Tired</item>
+        <item>😱 Surprised</item>
+    </string-array>
+
+
+</resources>

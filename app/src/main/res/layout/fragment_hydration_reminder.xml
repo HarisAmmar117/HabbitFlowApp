@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/backgroundLight"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@color/cardBackground"
+        android:padding="24dp"
+        android:layout_margin="16dp"
+        android:elevation="8dp"
+        android:layout_gravity="center"
+        android:clipToOutline="true"
+        android:layout_marginTop="32dp">
+
+        <TextView
+            android:id="@+id/tvHydrationTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hydration Reminder"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimaryDark"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select reminder interval:"
+            android:textColor="@color/textPrimary"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerInterval"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/spinner_background"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvCountdown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Next reminder in --:--"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimaryDark"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnStartReminder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Reminder"
+            android:backgroundTint="@color/colorPrimaryDark"
+            android:textColor="@color/buttonText"
+            android:layout_marginBottom="10dp"
+            android:elevation="4dp" />
+
+        <Button
+            android:id="@+id/btnStopReminder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stop Reminder"
+            android:backgroundTint="@android:color/holo_red_dark"
+            android:textColor="@color/white"
+            android:elevation="4dp" />
+
+    </LinearLayout>
+</LinearLayout>

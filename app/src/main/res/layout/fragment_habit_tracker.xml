@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/backgroundLight"
+    android:padding="16dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvHabitTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/habit_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorPrimaryDark"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Circular Progress -->
+    <RelativeLayout
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginBottom="16dp">
+
+        <ProgressBar
+            android:id="@+id/pbHabitsBackground"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:max="100"
+            android:progress="100"
+            android:progressDrawable="@drawable/circular_progress_background"
+            android:indeterminate="false" />
+
+        <ProgressBar
+            android:id="@+id/pbHabits"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:max="100"
+            android:progress="0"
+            android:progressDrawable="@drawable/circular_progress"
+            android:indeterminate="false" />
+
+        <TextView
+            android:id="@+id/tvProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimaryDark"
+            android:layout_centerInParent="true" />
+    </RelativeLayout>
+
+    <!-- Add Habit Input -->
+    <EditText
+        android:id="@+id/etNewHabit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/add_habit_hint"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:textColor="@color/textPrimary"
+        android:textColorHint="@color/textHint"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btnAddHabit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/add"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/buttonColor"
+            android:elevation="4dp"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnDeleteAll"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/delete"
+            android:textColor="@color/white"
+            android:backgroundTint="@android:color/holo_red_dark"
+            android:elevation="4dp"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <!-- Habit List -->
+    <ListView
+        android:id="@+id/lvHabits"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/textSecondary"
+        android:dividerHeight="1dp"
+        android:padding="8dp"
+        android:background="@color/cardBackground"
+        android:cacheColorHint="@android:color/transparent" />
+
+</LinearLayout>

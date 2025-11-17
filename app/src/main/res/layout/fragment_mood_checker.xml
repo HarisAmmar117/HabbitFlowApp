@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="@color/backgroundLight">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvMoodTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/mood_title"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorPrimaryDark"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvMoodToday"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/mood_today"
+        android:textSize="16sp"
+        android:textColor="@color/textSecondary"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Emoji Selector -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp"
+        android:paddingVertical="8dp">
+
+        <TextView
+            android:id="@+id/emojiHappy"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="😊"
+            android:textSize="36sp"
+            android:gravity="center"
+            android:alpha="0.5"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/emojiSad"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="😔"
+            android:textSize="36sp"
+            android:gravity="center"
+            android:alpha="0.5"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/emojiAngry"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="😡"
+            android:textSize="36sp"
+            android:gravity="center"
+            android:alpha="0.5"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/emojiTired"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="😴"
+            android:textSize="36sp"
+            android:gravity="center"
+            android:alpha="0.5"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/emojiSurprised"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="😱"
+            android:textSize="36sp"
+            android:gravity="center"
+            android:alpha="0.5"
+            android:padding="4dp" />
+    </LinearLayout>
+
+    <!-- Add Mood Button -->
+    <Button
+        android:id="@+id/btnAddMood"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="@string/add"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/colorPrimary"
+        android:layout_marginBottom="8dp"
+        android:elevation="4dp"
+        android:paddingVertical="12dp" />
+
+    <!-- Clear All Moods Button -->
+    <Button
+        android:id="@+id/btnClearMoods"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Clear All Moods"
+        android:textColor="@color/white"
+        android:backgroundTint="@android:color/holo_red_dark"
+        android:layout_marginBottom="16dp"
+        android:elevation="4dp"
+        android:paddingVertical="12dp" />
+
+    <!-- RecyclerView for past moods -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewMoods"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp"
+        android:scrollbars="vertical" />
+
+</LinearLayout>

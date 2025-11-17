@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:padding="24dp">
+
+    <!-- Illustration -->
+
+    <!-- Title -->
+
+    <ImageView
+        android:id="@+id/onboardImage"
+        android:layout_width="299dp"
+        android:layout_height="261dp"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/illustration_mood"
+        app:layout_constraintBottom_toTopOf="@+id/onboardTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.25" />
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/onboardTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="44dp"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="@string/onboard2_title"
+        android:textColor="@color/colorPrimaryDark"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/onboardImage" />
+
+    <TextView
+        android:id="@+id/onboardDesc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/onboard2_desc"
+        android:textColor="@color/textSecondary"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:fontFamily="sans-serif"
+        app:layout_constraintTop_toBottomOf="@id/onboardTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:paddingHorizontal="24dp"/>
+
+    <!-- Next Button -->
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
